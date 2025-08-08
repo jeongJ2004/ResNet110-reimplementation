@@ -25,8 +25,8 @@ class ResBlock(nn.Module):
         out = self.bn1(out)
         out = F.relu(out)
 
-        out = self.conv2(x)
-        out = self.bn2(x)
+        out = self.conv2(out)
+        out = self.bn2(out)
 
         # skip connection
         if self.use_downSample:
